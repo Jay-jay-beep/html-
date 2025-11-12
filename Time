@@ -1,0 +1,38 @@
+<!DOCtype html>
+<html>
+  <head>
+    <style>
+      body{
+        background-color:grey;
+      }
+      h2{
+        color:blue;
+        text-align: center;
+        padding: 23px;
+        background-color: white;
+      }
+      p{
+        color:white;
+        padding: 6px;
+        text-align: right;
+        background-color: red;
+        
+      }
+      button{
+        background-color: yellow;
+        padding: 15px;
+        font-size: 23px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>
+      SIMPLE JAVASCRIPT TIME PROGRAM
+    </h2><br><br>
+    <button type="button"
+onclick="document.getElementById('boy').innerHTML = Date()">
+      Click to display current Date and time
+    </button>
+    <p id="boy"></p>
+  </body>
+</html>
